@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fatimakhm\\Desktop\\API-pro2\\API-pro2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{714BA63F-F263-45E4-AD04-45B2C9DA0A3B}|API-pro2\\API-pro2.csproj|c:\\users\\fatimakhm\\desktop\\api-pro2\\api-pro2\\api-pro2\\data\\studentappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{714BA63F-F263-45E4-AD04-45B2C9DA0A3B}|API-pro2\\API-pro2.csproj|solutionrelative:api-pro2\\data\\studentappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{714BA63F-F263-45E4-AD04-45B2C9DA0A3B}|API-pro2\\API-pro2.csproj|c:\\users\\fatimakhm\\desktop\\api-pro2\\api-pro2\\api-pro2\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{714BA63F-F263-45E4-AD04-45B2C9DA0A3B}|API-pro2\\API-pro2.csproj|solutionrelative:api-pro2\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{714BA63F-F263-45E4-AD04-45B2C9DA0A3B}|API-pro2\\API-pro2.csproj|c:\\users\\fatimakhm\\desktop\\api-pro2\\api-pro2\\api-pro2\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{714BA63F-F263-45E4-AD04-45B2C9DA0A3B}|API-pro2\\API-pro2.csproj|solutionrelative:api-pro2\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{714BA63F-F263-45E4-AD04-45B2C9DA0A3B}|API-pro2\\API-pro2.csproj|c:\\users\\fatimakhm\\desktop\\api-pro2\\api-pro2\\api-pro2\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{714BA63F-F263-45E4-AD04-45B2C9DA0A3B}|API-pro2\\API-pro2.csproj|solutionrelative:api-pro2\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 311,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentAppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\API-pro2\\API-pro2\\API-pro2\\Data\\StudentAppDbContext.cs",
+              "RelativeDocumentMoniker": "API-pro2\\Data\\StudentAppDbContext.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\API-pro2\\API-pro2\\API-pro2\\Data\\StudentAppDbContext.cs*",
+              "RelativeToolTip": "API-pro2\\Data\\StudentAppDbContext.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:42:06.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\API-pro2\\API-pro2\\API-pro2\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "API-pro2\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\API-pro2\\API-pro2\\API-pro2\\Controllers\\StudentController.cs*",
+              "RelativeToolTip": "API-pro2\\Controllers\\StudentController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:37:36.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\API-pro2\\API-pro2\\API-pro2\\Models\\Group.cs",
+              "RelativeDocumentMoniker": "API-pro2\\Models\\Group.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\API-pro2\\API-pro2\\API-pro2\\Models\\Group.cs*",
+              "RelativeToolTip": "API-pro2\\Models\\Group.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:35:30.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\API-pro2\\API-pro2\\API-pro2\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "API-pro2\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\API-pro2\\API-pro2\\API-pro2\\Models\\Student.cs*",
+              "RelativeToolTip": "API-pro2\\Models\\Student.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:33:35.64Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
